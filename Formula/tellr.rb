@@ -15,9 +15,9 @@
 class Tellr < Formula
   desc "AI-powered slide generator for Databricks"
   homepage "https://github.com/robertwhiffin/ai-slide-generator"
-  url "https://github.com/robertwhiffin/ai-slide-generator/archive/84d6033ee3f9fa27de1b801c589a6f3252ade7ad.tar.gz"
-  version "2026.12.12.84d6033"
-  sha256 "8f87108267394d8bdea266eb44bffe0b602a738026355f53a3e6ac3f791d96b7"
+  url "https://github.com/robertwhiffin/ai-slide-generator/archive/552e7bcb4aed02d335437d75a93d9fd0fad9a5e6.tar.gz"
+  version "2026.12.14.552e7bc"
+  sha256 "c3b9bbd695b523c2ed3170b41dbc39ed384a9d2283756afd5c022d0dc09bba4b"
   license "Apache-2.0"
 
   # Dependencies
